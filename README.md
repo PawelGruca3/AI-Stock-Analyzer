@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-## StockAI Monorepo (Full-Stack)
+## Stock AI Analyzer
 
 AI-powered stock analysis platform scaffold built as a clean monorepo:
 
@@ -144,5 +143,3 @@ In another terminal (beat scheduler):
 - **Health checks**: `docker-compose.yml` includes simple HTTP health checks for dependency ordering.
 
 =======
-# AI-Stock-Analyzer
->>>>>>> 11ba320be09980b44ad1ef4042f8f38813d5e52c
