@@ -1,0 +1,14 @@
+{
+  "name": "stockai-monorepo",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "shared"
+  ],
+  "scripts": {
+    "build": "npm -w shared run build && npm -w frontend run build",
+    "dev": "npm -w frontend run dev",
+    "lint": "npm -w frontend run lint"
+  }
+}
+
